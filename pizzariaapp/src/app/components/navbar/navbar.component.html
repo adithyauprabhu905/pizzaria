@@ -1,0 +1,105 @@
+<div class="navbar">
+
+    <!-- LEFT -->
+
+    <div class="logo-section">
+
+        <img
+            src="assets/logo.png"
+            class="logo"
+            routerLink="/"
+        >
+
+
+
+        <h2 routerLink="/">
+
+            Pizzaria
+
+        </h2>
+
+    </div>
+
+
+
+    <!-- RIGHT -->
+
+    <div class="nav-links">
+
+        <a routerLink="/">
+
+            Home
+
+        </a>
+
+
+
+        <a routerLink="/order-pizza">
+
+            Order Pizza
+
+        </a>
+
+
+
+        <a (click)="goToCustomizePizza()">
+
+            Customize Pizza
+
+        </a>
+
+
+
+        <a routerLink="/shopping-cart">
+
+            Cart
+
+        </a>
+
+
+
+        <a
+            *ngIf="!isLoggedIn"
+            routerLink="/login"
+        >
+
+            Login
+
+        </a>
+
+
+
+        <a
+            *ngIf="!isLoggedIn"
+            routerLink="/register"
+        >
+
+            Register
+
+        </a>
+
+
+
+        <a
+            *ngIf="isLoggedIn"
+            (click)="logout()"
+        >
+
+            Logout
+
+        </a>
+
+
+
+        <button
+            class="dark-btn"
+            (click)="toggleDarkMode()"
+        >
+
+            🌙 Dark Mode
+
+        </button>
+
+    </div>
+
+</div>

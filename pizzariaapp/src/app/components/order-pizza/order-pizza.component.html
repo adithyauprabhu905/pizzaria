@@ -1,0 +1,208 @@
+<div class="order-container">
+
+    <!-- HEADING -->
+
+    <div class="heading-section">
+
+        <h1>
+
+            Order Your Favourite Pizza
+
+        </h1>
+
+
+
+        <p>
+
+            Freshly baked pizzas with delicious toppings
+
+        </p>
+
+    </div>
+
+
+
+    <!-- SEARCH -->
+
+    <div class="search-section">
+
+        <input
+            type="text"
+            placeholder="Search Pizza..."
+            [(ngModel)]="searchText"
+            (input)="searchPizza()"
+        >
+
+    </div>
+
+
+
+    <!-- FILTER BUTTONS -->
+
+    <div class="filter-buttons">
+
+        <button (click)="filterPizza('all')">
+
+            All
+
+        </button>
+
+
+
+        <button (click)="filterPizza('veg')">
+
+            Veg
+
+        </button>
+
+
+
+        <button (click)="filterPizza('nonveg')">
+
+            Non Veg
+
+        </button>
+
+    </div>
+
+
+
+    <!-- PIZZA GRID -->
+
+    <div class="pizza-grid">
+
+        <div
+            class="pizza-card"
+
+            *ngFor="let pizza of filteredPizzas"
+        >
+
+            <!-- IMAGE -->
+
+            <div class="pizza-image">
+
+                <img [src]="pizza.image">
+
+            </div>
+
+
+
+            <!-- CONTENT -->
+
+            <div class="pizza-content">
+
+                <h2>
+
+                    {{ pizza.name }}
+
+                </h2>
+
+
+
+                <p class="description">
+
+                    {{ pizza.description }}
+
+                </p>
+
+
+
+                <!-- TYPE -->
+
+                <div
+                    *ngIf="pizza.type == 'veg'"
+                    class="veg-box"
+                >
+
+                    VEG
+
+                </div>
+
+
+
+                <div
+                    *ngIf="pizza.type == 'nonveg'"
+                    class="nonveg-box"
+                >
+
+                    NON VEG
+
+                </div>
+
+
+
+                <!-- PRICE -->
+
+                <h3>
+
+                    ₹ {{ pizza.price }}
+
+                </h3>
+
+
+
+                <!-- INGREDIENTS -->
+
+                <p>
+
+                    <strong>
+
+                        Ingredients :
+
+                    </strong>
+
+                    {{ pizza.ingredients }}
+
+                </p>
+
+
+
+                <!-- TOPPINGS -->
+
+                <p>
+
+                    <strong>
+
+                        Toppings :
+
+                    </strong>
+
+                    {{ pizza.topping }}
+
+                </p>
+
+
+
+                <!-- BUTTONS -->
+
+                <div class="button-group">
+
+                    <button
+                        class="cart-btn"
+                        (click)="addToCart(pizza)"
+                    >
+
+                        Add To Cart
+
+                    </button>
+
+
+
+                    <button
+                        class="custom-btn"
+                        (click)="customizePizza(pizza)"
+                    >
+
+                        Select Pizza
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

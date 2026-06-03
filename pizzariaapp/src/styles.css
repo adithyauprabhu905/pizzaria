@@ -1,0 +1,147 @@
+body {
+
+    margin: 0;
+
+    padding: 0;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    transition: background-color 0.3s ease;
+
+}
+
+
+
+/* DARK MODE */
+
+.dark-mode {
+
+    background-color: #121212;
+
+    color: white;
+
+}
+
+
+
+/* NAVBAR */
+
+.dark-mode .navbar {
+
+    background-color: #1e1e1e !important;
+
+}
+
+
+
+/* PIZZA CARDS */
+
+.dark-mode .pizza-card {
+
+    background-color: #1e1e1e;
+
+    color: white;
+
+    border: 1px solid #444;
+
+}
+
+
+
+/* CUSTOMIZE PAGE */
+
+.dark-mode .customize-container {
+
+    background-color: #121212;
+
+}
+
+
+
+/* INGREDIENT BOX */
+
+.dark-mode .ingredient-box {
+
+    background-color: #1e1e1e;
+
+    color: white;
+
+    border: 1px solid #444;
+
+}
+
+
+
+/* SHOPPING CART */
+
+.dark-mode .cart-container {
+
+    background-color: #121212;
+
+}
+
+
+
+.dark-mode .cart-card {
+
+    background-color: #1e1e1e;
+
+    color: white;
+
+    border: 1px solid #444;
+
+}
+
+
+
+/* INPUTS */
+
+.dark-mode input {
+
+    background-color: #222;
+
+    color: white;
+
+    border: 1px solid #555;
+
+}
+
+
+
+/* BUTTONS */
+
+.dark-mode button {
+
+    background-color: #333;
+
+    color: white;
+
+}
+
+
+
+/* TEXT */
+
+.dark-mode h1,
+
+.dark-mode h2,
+
+.dark-mode h3,
+
+.dark-mode h4,
+
+.dark-mode h5,
+
+.dark-mode p,
+
+.dark-mode span,
+
+.dark-mode strong,
+
+.dark-mode label,
+
+.dark-mode a {
+
+    color: white;
+
+}

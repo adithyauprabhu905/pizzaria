@@ -1,0 +1,162 @@
+<div class="cart-container">
+
+    <h1>
+
+        Shopping Cart
+
+    </h1>
+
+
+
+    <div
+        *ngIf="cartItems.length == 0"
+        class="empty-cart"
+    >
+
+        Cart Is Empty
+
+    </div>
+
+
+
+    <div
+        class="cart-card"
+
+        *ngFor="let item of cartItems"
+    >
+
+        <!-- IMAGE -->
+
+        <div class="cart-image">
+
+            <img [src]="item.image">
+
+        </div>
+
+
+
+        <!-- DETAILS -->
+
+        <div class="cart-details">
+
+            <h2>
+
+                {{ item.pizzaName }}
+
+            </h2>
+
+
+
+            <h3>
+
+                ₹ {{ item.totalPrice }}
+
+            </h3>
+
+
+
+            <p>
+
+                Quantity :
+
+                <strong>
+
+                    {{ item.quantity }}
+
+                </strong>
+
+            </p>
+
+
+
+            <!-- INGREDIENTS -->
+
+            <div
+                *ngIf="item.selectedIngredients.length > 0"
+            >
+
+                <h4>
+
+                    Extra Ingredients
+
+                </h4>
+
+
+
+                <div
+                    class="ingredient-row"
+
+                    *ngFor="let ingredient of item.selectedIngredients"
+                >
+
+                    <span>
+
+                        {{ ingredient.name }}
+
+                    </span>
+
+
+
+                    <span>
+
+                        ₹ {{ ingredient.price }}
+
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- BUTTONS -->
+
+            <div class="button-group">
+
+                <button
+                    (click)="increaseQuantity(item._id)"
+                >
+
+                    +
+
+                </button>
+
+
+
+                <button
+                    (click)="decreaseQuantity(item._id)"
+                >
+
+                    -
+
+                </button>
+
+
+
+                <button
+                    class="delete-btn"
+
+                    (click)="deleteItem(item._id)"
+                >
+
+                    Delete
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- TOTAL -->
+
+    <div class="grand-total">
+
+        Grand Total : ₹ {{ grandTotal }}
+
+    </div>
+
+</div>

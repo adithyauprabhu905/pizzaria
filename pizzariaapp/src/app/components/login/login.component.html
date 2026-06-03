@@ -1,0 +1,51 @@
+<div class="auth-container">
+
+    <div class="auth-card">
+
+        <h1>
+
+            Login
+
+        </h1>
+
+
+
+        <input
+            type="email"
+            placeholder="Enter Email"
+            [(ngModel)]="loginData.email"
+        >
+
+
+
+        <input
+            type="password"
+            placeholder="Enter Password"
+            [(ngModel)]="loginData.password"
+        >
+
+
+
+        <button (click)="login()">
+
+            Login
+
+        </button>
+
+
+
+        <p>
+
+            Don't have an account?
+
+            <span routerLink="/register">
+
+                Register
+
+            </span>
+
+        </p>
+
+    </div>
+
+</div>

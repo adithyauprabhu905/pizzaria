@@ -1,0 +1,191 @@
+.navbar {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 18px 50px;
+
+    background-color: black;
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 1000;
+
+    border-bottom: 3px solid orange;
+
+}
+
+
+
+/* LEFT SECTION */
+
+.logo-section {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+}
+
+
+
+/* LOGO */
+
+.logo {
+
+    width: 75px;
+
+    height: 75px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    cursor: pointer;
+
+}
+
+
+
+/* TITLE */
+
+.logo-section h2 {
+
+    color: orange;
+
+    font-size: 42px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    margin: 0;
+
+}
+
+
+
+/* NAV LINKS */
+
+.nav-links {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 35px;
+
+}
+
+
+
+/* LINKS */
+
+.nav-links a {
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 24px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+
+}
+
+
+
+/* HOVER */
+
+.nav-links a:hover {
+
+    color: orange;
+
+}
+
+
+
+/* DARK MODE BUTTON */
+
+.dark-btn {
+
+    background-color: orange;
+
+    color: black;
+
+    border: none;
+
+    padding: 12px 22px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+
+}
+
+
+
+/* BUTTON HOVER */
+
+.dark-btn:hover {
+
+    background-color: #ffcc33;
+
+}
+
+
+
+/* RESPONSIVE */
+
+@media screen and (max-width: 900px) {
+
+    .navbar {
+
+        flex-direction: column;
+
+        gap: 20px;
+
+    }
+
+
+
+    .nav-links {
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+    }
+
+
+
+    .logo-section h2 {
+
+        font-size: 32px;
+
+    }
+
+
+
+    .nav-links a {
+
+        font-size: 20px;
+
+    }
+
+}

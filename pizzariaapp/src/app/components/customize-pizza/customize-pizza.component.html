@@ -1,0 +1,111 @@
+<div class="customize-container">
+
+    <!-- HEADING -->
+
+    <div class="customize-heading">
+
+        <h1>
+            Pizzeria now gives you options to customize the selected pizza.
+        </h1>
+
+        <p>
+            Customize your selected pizza by choosing ingredients from the list below
+        </p>
+
+    </div>
+
+
+
+    <!-- SELECTED PIZZA -->
+
+    <div class="selected-pizza">
+
+        <h2>
+            Selected Pizza : {{ selectedPizza.name }}
+        </h2>
+
+        <h3>
+            Base Price : ₹ {{ selectedPizza.price }}
+        </h3>
+
+    </div>
+
+
+
+    <!-- INGREDIENT CONTAINER -->
+
+    <div class="ingredient-container">
+
+        <div class="ingredient-grid">
+
+            <div
+                class="ingredient-card"
+                *ngFor="let ingredient of filteredIngredients"
+            >
+
+                <!-- IMAGE -->
+
+                <img
+                    [src]="ingredient.image"
+                    alt="ingredient"
+                >
+
+
+
+                <!-- NAME -->
+
+              <h3 class="ingredient-name">
+
+    {{ ingredient.tname }}
+
+</h3>
+
+
+
+                <!-- PRICE -->
+
+                <p class="ingredient-price">
+
+                    ₹ {{ ingredient.price }}
+
+                </p>
+
+
+
+                <!-- CHECKBOX -->
+
+                <label class="checkbox-label">
+
+                    <input
+                        type="checkbox"
+                        (change)="selectIngredient(ingredient)"
+                    >
+
+                    Add
+
+                </label>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- BUTTON -->
+
+    <div class="build-btn-section">
+
+        <button
+            class="build-btn"
+            (click)="buildPizza()"
+        >
+
+            Build Pizza
+
+        </button>
+
+    </div>
+
+</div>
